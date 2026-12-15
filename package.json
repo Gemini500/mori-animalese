@@ -1,0 +1,14 @@
+{
+  "name": "mori-animalese",
+  "version": "0.1.0",
+  "description": "Clean-room MIT ACNH-style Animalese phonetic vocal-tract speech synthesizer (ZH/EN/JA, zero dependencies, zero audio assets)",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/basic.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gemini500/mori-animalese.git"
+  }
+}
